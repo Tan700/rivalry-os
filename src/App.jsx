@@ -1,5 +1,11 @@
+import Applayout from "./components/layout/Applayout";
+
 function App() {
-  return <h1>RivalryOS</h1>;
+  return (
+    <Applayout>
+      <h1>Hii</h1>
+    </Applayout>
+  );
 }
 
 export default App;
