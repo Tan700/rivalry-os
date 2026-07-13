@@ -1,10 +1,8 @@
 function Navbar(){
     return(
-        <div>
-            <nav>
-                NavBar
-            </nav>
-        </div>
+        <nav>
+            Navbar
+        </nav>
     )
 }
 

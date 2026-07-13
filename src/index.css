@@ -1,1 +1,62 @@
 @import "tailwindcss";
+/* ------------------------------
+   CSS Reset
+--------------------------------*/
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ------------------------------
+   Global Defaults
+--------------------------------*/
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+
+  font-family: "Inter", sans-serif;
+
+  background-color: #09090b;
+  color: #f4f4f5;
+
+  line-height: 1.5;
+
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* ------------------------------
+   Media Defaults
+--------------------------------*/
+
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* ------------------------------
+   Form Elements
+--------------------------------*/
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
