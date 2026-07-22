@@ -1,9 +1,10 @@
 import Applayout from "./components/layout/Applayout";
+import Home from "./pages/Home";
 
 function App() {
   return (
     <Applayout>
-      <h1>Hii</h1>
+      <Home/>
     </Applayout>
   );
 }

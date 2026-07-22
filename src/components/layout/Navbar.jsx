@@ -1,7 +1,10 @@
 function Navbar(){
     return(
         <nav>
-            Navbar
+            <h2>Rivalry OS</h2>
+            <input type="text" placeholder="Search" />
+            <p>Notification</p>
+            <p>Profile</p>
         </nav>
     )
 }
