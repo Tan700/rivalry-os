@@ -1,4 +1,4 @@
-import LivePreviewCard from "../components/home/LivePriewCard";
+import LivePreviewCard from "../components/home/LivePreviewCard";
 
 function Home(){
     return (
